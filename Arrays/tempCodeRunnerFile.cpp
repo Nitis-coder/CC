@@ -1,0 +1,1 @@
+cout<<change(x)<<endl;
